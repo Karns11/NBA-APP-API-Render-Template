@@ -1,1 +1,4 @@
 fastapi[all]
+nba_api
+uvicorn
+pandas
